@@ -1,7 +1,4 @@
-# Book-Finder-App
-Created with CodeSandbox
-
-# 📚 Book-Finder-App
+# 📚 Book Finder App
 Created with CodeSandbox
 
 A simple web app to search for books, explore details, and save favorites.  
