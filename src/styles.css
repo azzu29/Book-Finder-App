@@ -1,0 +1,285 @@
+/* General container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, sans-serif;
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Book Finder Home Search */
+.clickable {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.clickable:hover {
+  color: #2563eb; /* same as active tab color */
+}
+
+/* Search bar */
+.search-bar {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border: 3px solid #5c49ed;
+  border-radius: 6px;
+}
+
+.search-bar button {
+  padding: 10px 16px;
+  font-size: 1rem;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-bar button:hover {
+  background: #1d4ed8;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.tabs button.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* Info / empty messages */
+.info {
+  text-align: center;
+  grid-column: 1 / -1;
+  color: #555;
+  font-size: 1rem;
+  margin-top: 20px;
+}
+
+/* Grid Layout */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin: 8px 0;
+}
+
+.muted {
+  color: #555;
+  font-size: 0.85rem;
+}
+
+.muted.small {
+  font-size: 0.75rem;
+  color: #777;
+}
+
+/* Actions */
+.actions {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.actions button {
+  border: none;
+  background: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.actions button:hover {
+  transform: scale(1.2);
+}
+
+.actions a {
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: #2563eb;
+  transition: color 0.2s;
+}
+
+.actions a:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+}
+.about {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #e7edf4;
+  border-radius: 12px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.about h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.about p {
+  margin: 0.5rem 0;
+  color: #555;
+}
+button.active {
+  background-color: #007bff;
+  color: white;
+}
+
+/* Tabs stylying */
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 0.5rem;
+}
+
+.tabs button {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  padding: 0.5rem;
+  cursor: pointer;
+  position: relative;
+  color: #555;
+  transition: color 0.3s;
+}
+
+.tabs button:hover {
+  color: #007bff;
+}
+
+.tabs button.active {
+  background: #2563eb;
+  color: #fff; /* White text for contrast */
+  font-weight: bold;
+}
+
+.tabs button.active::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #007bff;
+  border-radius: 2px;
+}
+
+/* tabs hover  */
+
+.tabs button.active {
+  background: #2563eb; /* main blue */
+  color: #fff; /* white text */
+  font-weight: bold;
+}
+
+.tabs button.active:hover {
+  background: #1d4ed8; /* darker shade of blue on hover */
+}
+.load-more-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  background-color: #2563eb;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.load-more-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Scroll button */
+.scroll-top {
+  position: fixed;
+  bottom: 60px;
+  right: 30px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, transform 0.2s;
+  z-index: 1000;
+}
+
+.scroll-top:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
